@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: tradeguard
+    folder: TradeGuard
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
